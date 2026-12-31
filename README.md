@@ -236,5 +236,3 @@ Select **Silent Hill 2** or **Silent Hill 4** and tap **CEK ISO**. The launcher 
 **Copyright © 2026 Carmenestar ([luhaouyu](https://github.com/luhaouyu))** — Official repository: [`https://github.com/luhaouyu/SilentHillCollection`](https://github.com/luhaouyu/SilentHillCollection)
 
 This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see the [LICENSE](LICENSE) and [NOTICE](NOTICE) files for full details.
-
-> **Redistribution Notice (GPL-3.0 Sections 4, 5(a) & 6):** Forks or mirrors must keep original copyright and author attribution intact, carry prominent notices stating any modifications and dates, and publish the **exact Corresponding Source Code** for any modified or re-signed APK binaries distributed.
