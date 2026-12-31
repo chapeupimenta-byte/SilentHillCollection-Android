@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Carmenestar (luhaouyu) — https://github.com/luhaouyu/SilentHillCollection
+// Notice: Keep this copyright notice intact and provide Corresponding Source for any modified APK (GPL-3.0 §4-6).
 package com.shcollection.port;
 
 import android.app.Activity;
@@ -1069,7 +1072,7 @@ public final class LauncherActivity extends Activity {
 
         box.addView(makeMinimalDivider(10, 12));
 
-        box.addView(makeMinimalRow("MAINTAINER", "carmenesatar  \u00B7  GPL-3.0", false, 0));
+        box.addView(makeMinimalRow("MAINTAINER", "Carmenestar (luhaouyu)  \u00B7  GPL-3.0", false, 0));
         box.addView(makeMinimalRow("GAMES",
                 "SH2 (Xbox)  \u00B7  SH3 (PC)  \u00B7  SH4 (Xbox)  \u00B7  Chaos Legion (Bonus PC)", false, 10));
         box.addView(makeMinimalRow("STACK",

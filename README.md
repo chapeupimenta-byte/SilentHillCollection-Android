@@ -210,6 +210,9 @@ Select **Silent Hill 2** or **Silent Hill 4** and tap **CEK ISO**. The launcher 
 
 ## 🙏 Credits & Acknowledgments
 
+### Author & Maintainer
+- **Carmenestar (`luhaouyu`)** — Creator & lead maintainer of **Silent Hill Collection** (`https://github.com/luhaouyu/SilentHillCollection`): unified Vulkan 1.1+ Android renderer (`vk_backend.cpp`), PE32/Win32/DX8/DirectSound8/DirectInput8 bridges, SH2/SH3/SH4/Chaos Legion ARM64 ports, OTS TPP camera, Compute VS / NEON dual-path, multi-process Android launcher, touch pad (`LiquidGlassPadView`), and CI/PGO build system.
+
 ### Games & Original Creators
 - **Konami / Team Silent** — Original creators of *Silent Hill 2*, *Silent Hill 3*, and *Silent Hill 4: The Room*.
 - **Capcom** — Original creator of *Chaos Legion*.
@@ -228,6 +231,10 @@ Select **Silent Hill 2** or **Silent Hill 4** and tap **CEK ISO**. The launcher 
 
 ---
 
-## 📄 License
+## 📄 License & Copyright
 
-This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see the [LICENSE](LICENSE) file for full details.
+**Copyright © 2026 Carmenestar ([luhaouyu](https://github.com/luhaouyu))** — Official repository: [`https://github.com/luhaouyu/SilentHillCollection`](https://github.com/luhaouyu/SilentHillCollection)
+
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see the [LICENSE](LICENSE) and [NOTICE](NOTICE) files for full details.
+
+> **Redistribution Notice (GPL-3.0 Sections 4, 5(a) & 6):** Forks or mirrors must keep original copyright and author attribution intact, carry prominent notices stating any modifications and dates, and publish the **exact Corresponding Source Code** for any modified or re-signed APK binaries distributed.

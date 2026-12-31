@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Carmenestar (luhaouyu) — https://github.com/luhaouyu/SilentHillCollection
+// Notice: Keep this copyright notice intact and provide Corresponding Source for any modified APK (GPL-3.0 §4-6).
 package com.shcollection.port;
 
 import android.Manifest;

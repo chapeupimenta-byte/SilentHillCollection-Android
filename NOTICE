@@ -1,0 +1,20 @@
+Silent Hill Collection — Native Android Port (ARM64 · Vulkan)
+Copyright (C) 2026 Carmenestar (luhaouyu)
+Official repository: https://github.com/luhaouyu/SilentHillCollection
+
+This project is free software licensed under the GNU General Public License
+version 3.0 (GPL-3.0). See the LICENSE file for the full license text.
+
+Redistribution & Modification Notice (GNU GPL-3.0 Sections 4, 5, and 6):
+1. All copyright notices, author attribution ("Carmenestar (luhaouyu)"), and
+   references to the official repository (https://github.com/luhaouyu/SilentHillCollection)
+   MUST be kept intact in both source code and the in-app About/Credits screen.
+2. Any modified version or fork MUST carry prominent notices stating that you
+   modified the original work and giving a relevant date (GPL-3.0 Section 5(a)).
+3. Any redistribution of compiled/re-signed APKs or binaries MUST be accompanied
+   by the exact, complete Corresponding Source Code matching those binaries
+   (GPL-3.0 Section 6).
+
+Third-party components (SDL3, glslang, Zydis, tomlplusplus, XboxXBE-Recomp,
+Vulkan Headers, AMD FSR 1.0) remain under their respective licenses as listed
+in README.md.
